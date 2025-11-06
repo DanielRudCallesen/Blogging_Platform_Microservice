@@ -1,0 +1,65 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11123.170 d18.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shared.Mongo", "BuildingBlocks\Shared.Mongo\Shared.Mongo.csproj", "{CE6E5EE0-DBD1-4B4E-A1CB-5C6BF3B76A68}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UsersService", "Services\UsersService\UsersService.csproj", "{0FFFA29F-72CC-46BB-A7CF-75C1A3286257}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BlogsService", "BlogsService\BlogsService.csproj", "{B7195A44-6CA0-4E69-900A-321CAA111CEC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PostsService", "Services\PostsService\PostsService.csproj", "{3FE681C3-C135-46D0-9011-B1C58D28C5AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommentsService", "Services\CommentsService\CommentsService.csproj", "{1F00ED32-1869-40D7-AC6C-52130662CBC1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shared", "Shared", "{F94A4981-2696-4CF1-838B-6C02234C681C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{EDD0A6B3-F9C6-4A72-A445-8EA28C4D4ABC}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{E279F91A-9C85-4B4E-9055-CA608C8D7E0F}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yml = docker-compose.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE6E5EE0-DBD1-4B4E-A1CB-5C6BF3B76A68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE6E5EE0-DBD1-4B4E-A1CB-5C6BF3B76A68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE6E5EE0-DBD1-4B4E-A1CB-5C6BF3B76A68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE6E5EE0-DBD1-4B4E-A1CB-5C6BF3B76A68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0FFFA29F-72CC-46BB-A7CF-75C1A3286257}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0FFFA29F-72CC-46BB-A7CF-75C1A3286257}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0FFFA29F-72CC-46BB-A7CF-75C1A3286257}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0FFFA29F-72CC-46BB-A7CF-75C1A3286257}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7195A44-6CA0-4E69-900A-321CAA111CEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7195A44-6CA0-4E69-900A-321CAA111CEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7195A44-6CA0-4E69-900A-321CAA111CEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7195A44-6CA0-4E69-900A-321CAA111CEC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3FE681C3-C135-46D0-9011-B1C58D28C5AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FE681C3-C135-46D0-9011-B1C58D28C5AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FE681C3-C135-46D0-9011-B1C58D28C5AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FE681C3-C135-46D0-9011-B1C58D28C5AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F00ED32-1869-40D7-AC6C-52130662CBC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F00ED32-1869-40D7-AC6C-52130662CBC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F00ED32-1869-40D7-AC6C-52130662CBC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F00ED32-1869-40D7-AC6C-52130662CBC1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CE6E5EE0-DBD1-4B4E-A1CB-5C6BF3B76A68} = {F94A4981-2696-4CF1-838B-6C02234C681C}
+		{0FFFA29F-72CC-46BB-A7CF-75C1A3286257} = {EDD0A6B3-F9C6-4A72-A445-8EA28C4D4ABC}
+		{B7195A44-6CA0-4E69-900A-321CAA111CEC} = {EDD0A6B3-F9C6-4A72-A445-8EA28C4D4ABC}
+		{3FE681C3-C135-46D0-9011-B1C58D28C5AE} = {EDD0A6B3-F9C6-4A72-A445-8EA28C4D4ABC}
+		{1F00ED32-1869-40D7-AC6C-52130662CBC1} = {EDD0A6B3-F9C6-4A72-A445-8EA28C4D4ABC}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3D9F1396-0076-4AB0-B7B4-188DB4EB94CF}
+	EndGlobalSection
+EndGlobal

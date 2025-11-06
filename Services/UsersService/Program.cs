@@ -1,11 +1,16 @@
+using Shared.Mongo.Configurations;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
 builder.Services.AddControllers();
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
+builder.Services.AddMongo(builder.Configuration);
+builder.Services.AddMongoRepository<User>("users");
+
 
 var app = builder.Build();
 

@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace Shared.Mongo.Data
 {
-    internal sealed class MongoRepository<T> : IMongoRepository where T : IEntity
+    internal sealed class MongoRepository<T> : IMongoRepository<T> where T : IEntity
     {
         public IMongoCollection<T> Collection { get; }
 
@@ -18,7 +18,7 @@ namespace Shared.Mongo.Data
         public async Task<T?> Get(string id, CancellationToken ct = default)
         {
             if (!ObjectId.TryParse(id, out var oid)) return default;
-            var cursor = await Collection.Find(x => x.Id == oid, cancellationToken: ct);
+            var cursor = await Collection.FindAsync(x => x.Id == oid, cancellationToken: ct);
             return await cursor.FirstOrDefaultAsync(ct);
         }
 

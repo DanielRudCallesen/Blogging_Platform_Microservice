@@ -8,6 +8,7 @@ using MongoDB.Driver;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
+using Shared.Mongo.Data;
 
 namespace Shared.Mongo.Configurations
 {
@@ -22,11 +23,26 @@ namespace Shared.Mongo.Configurations
                 var opts = sp.GetRequiredService<IOptions<MongoOptions>>().Value;
                 return new MongoClient(opts.ConnectionString);
             });
+
+            services.AddSingleton(sp =>
+            {
+                var opts = sp.GetRequiredService<IOptions<MongoOptions>>().Value;
+                var client = sp.GetRequiredService<IMongoClient>();
+                return client.GetDatabase(opts.DatabaseName);
+            });
+
+            return services;
         }
 
         public static IServiceCollection AddMongoRepository<T>(this IServiceCollection services, string collectionName) where T : IEntity
         {
+            services.AddSingleton<IMongoRepository<T>>(sp =>
+            {
+                var db = sp.GetRequiredService<IMongoDatabase>();
+                return new MongoRepository<T>(db, collectionName);
+            });
 
+            return services;
         }
     }
 }
